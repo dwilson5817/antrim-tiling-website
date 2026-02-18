@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="Generated icon">
+    <defs>
+        <linearGradient id="g_at" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#cb2d3e" />
+            <stop offset="100%" stop-color="#ef473a" />
+        </linearGradient>
+    </defs>
+    <rect width="260" height="260" rx="20" ry="20" fill="url(#g_at)" />
+    <text transform="translate(25 130)" font-size="110" font-family="Helvetica, Arial, sans-serif" font-weight="700" letter-spacing="0.01em" fill="#ffffff">
+        AT
+    </text>
+    <rect x="35" y="210" width="110" height="15" fill="#ffffff" />
+</svg>
